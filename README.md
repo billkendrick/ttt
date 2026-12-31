@@ -1,2 +1,0 @@
-# ttt
-ttt is a very simple one- or two-player Tic Tac Toe game played using a mouse.
